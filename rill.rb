@@ -5,21 +5,21 @@
 class Rill < Formula
   desc "The Rill CLI"
   homepage "https://github.com/rilldata/rill"
-  version "0.93.2"
+  version "0.93.3"
   license "Apache 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://cdn.rilldata.com/rill/v0.93.2/rill_darwin_amd64.zip"
-      sha256 "a2378f6cf788b526f73dbd9c1fafdc1dca966a7161095d7b26bb5f64e05df93a"
+      url "https://cdn.rilldata.com/rill/v0.93.3/rill_darwin_amd64.zip"
+      sha256 "f220c63370a3b75bdb04e2d8efd02c75a560295719f00476a2ec775206b87c69"
 
       define_method(:install) do
         bin.install "rill"
       end
     end
     if Hardware::CPU.arm?
-      url "https://cdn.rilldata.com/rill/v0.93.2/rill_darwin_arm64.zip"
-      sha256 "b7f8000376f4274db73e47c66edbd9e307bfc3f1538b092af0672fba4f794520"
+      url "https://cdn.rilldata.com/rill/v0.93.3/rill_darwin_arm64.zip"
+      sha256 "a5d67c0f7c1982f08d144a9638955014e4e46ddb802c378b71cc16a096bb9da8"
 
       define_method(:install) do
         bin.install "rill"
@@ -29,15 +29,15 @@ class Rill < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://cdn.rilldata.com/rill/v0.93.2/rill_linux_amd64.zip"
-      sha256 "5fc08acc3594b7f334993712dd287c3bea973f8639c75847229971d4c0946a84"
+      url "https://cdn.rilldata.com/rill/v0.93.3/rill_linux_amd64.zip"
+      sha256 "6486e1b2e6816d1dc5413dc2abae1b9b1a6713930c3a6dad9511f0dc4f4a2642"
       define_method(:install) do
         bin.install "rill"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://cdn.rilldata.com/rill/v0.93.2/rill_linux_arm64.zip"
-      sha256 "35068be3f090880545c1f26356eca9cc3d479cc49996c778fb3121fd87c55096"
+      url "https://cdn.rilldata.com/rill/v0.93.3/rill_linux_arm64.zip"
+      sha256 "40f25041471130261e8d80733aa67eba8d52deb218913d6a9002171ac7549161"
       define_method(:install) do
         bin.install "rill"
       end
